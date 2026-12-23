@@ -1,4 +1,5 @@
 # ITMADE Apps – releases
 
-Veľké inštalačné balíky aplikácií z [apps.itmade.online](https://apps.itmade.online).
-Obsahuje iba súbory na stiahnutie; zdrojový kód zostáva lokálne.
+Tento repozitár je pripravený ako budúci hostovateľ veľkých inštalačných balíkov aplikácií z [apps.itmade.online](https://apps.itmade.online).
+
+Aktuálne tu nie sú žiadne vydania – veľké súbory sú dočasne dostupné priamo na [apps.itmade.online](https://apps.itmade.online) (rozdelené na časti, ktoré stránka automaticky spojí).
